@@ -1,0 +1,61 @@
+@use '../../styles/mixins' as *;
+
+.workWithMe {
+  @include container;
+  padding-top: 96px;
+  padding-bottom: 40px;
+}
+
+.label {
+  @include section-label;
+}
+
+.title {
+  @include section-title;
+  margin-bottom: 16px;
+}
+
+.intro {
+  max-width: 640px;
+  margin: 0 0 36px;
+  color: var(--body);
+}
+
+.options {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr));
+  gap: 20px;
+}
+
+.option {
+  padding: 28px;
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+
+  h3 {
+    margin: 0 0 8px;
+    font-family: var(--font-display);
+    font-size: 22px;
+    font-weight: 600;
+  }
+}
+
+.tag {
+  margin: 0 0 8px;
+  @include mono-meta;
+}
+
+.text {
+  margin: 0;
+  font-size: 15px;
+  color: var(--body);
+}
+
+.cta {
+  margin: 20px 0 0;
+
+  a {
+    font-weight: 600;
+    font-size: 15px;
+  }
+}

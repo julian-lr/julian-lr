@@ -1,0 +1,53 @@
+.logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.tile {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 8px;
+  background: var(--ink);
+  color: var(--on-ink-accent);
+
+  svg {
+    width: 16px;
+    height: 16px;
+  }
+}
+
+.wordmark {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 21px;
+  letter-spacing: -0.02em;
+  color: var(--ink);
+}
+
+.lr {
+  color: var(--muted);
+}
+
+.lg {
+  gap: 14px;
+
+  .tile {
+    width: 52px;
+    height: 52px;
+    border-radius: 13px;
+
+    svg {
+      width: 28px;
+      height: 28px;
+    }
+  }
+
+  .wordmark {
+    font-size: 52px;
+    letter-spacing: -0.03em;
+  }
+}

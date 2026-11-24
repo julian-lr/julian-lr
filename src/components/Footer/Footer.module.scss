@@ -1,0 +1,16 @@
+@use '../../styles/mixins' as *;
+
+.footer {
+  border-top: 1px solid var(--line);
+}
+
+.inner {
+  @include container;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  justify-content: space-between;
+  padding-top: 24px;
+  padding-bottom: 24px;
+  @include mono-meta;
+}

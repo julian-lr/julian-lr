@@ -12,19 +12,19 @@ const getSystemTheme = (): Theme =>
 export default function useTheme() {
   const getInitial = (): Theme => {
     if (typeof window === 'undefined') return 'light'
-    const saved = localStorage.getItem('theme') as Theme | null
-    return saved ?? getSystemTheme()
+    let saved: string | null = null
+    try {
+      saved = localStorage.getItem('theme')
+    } catch {
+      // storage unavailable
+    }
+    return saved === 'light' || saved === 'dark' ? saved : getSystemTheme()
   }
 
   const [theme, setThemeState] = useState<Theme>(getInitial)
 
   useEffect(() => {
     document.documentElement.setAttribute('data-theme', theme)
-    try {
-      localStorage.setItem('theme', theme)
-    } catch {
-      // ignore storage errors
-    }
   }, [theme])
 
   useEffect(() => {
@@ -42,7 +42,15 @@ export default function useTheme() {
     }
   }, [])
 
-  const setTheme = useCallback((t: Theme) => setThemeState(t), [])
+  // Only an explicit toggle is saved, so the site keeps following the system until then
+  const setTheme = useCallback((t: Theme) => {
+    setThemeState(t)
+    try {
+      localStorage.setItem('theme', t)
+    } catch {
+      // ignore storage errors
+    }
+  }, [])
 
   return { theme, setTheme }
 }

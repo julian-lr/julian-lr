@@ -1,0 +1,140 @@
+@use '../../styles/mixins' as *;
+
+$menu-breakpoint: 760px;
+
+.header {
+  position: relative;
+  z-index: 100;
+  border-bottom: 1px solid var(--line);
+  background: var(--bg);
+}
+
+.bar {
+  @include container;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  align-items: center;
+  justify-content: space-between;
+  padding-top: 18px;
+  padding-bottom: 18px;
+}
+
+.home {
+  display: inline-flex;
+  text-decoration: none;
+}
+
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: 15px;
+  font-weight: 500;
+
+  a {
+    text-decoration: none;
+  }
+}
+
+.controls {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.langSwitch {
+  display: flex;
+  padding: 3px;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  font-family: var(--font-mono);
+  font-size: 12px;
+
+  button {
+    padding: 6px 10px;
+    border: 0;
+    border-radius: 999px;
+    background: transparent;
+    color: var(--ink);
+    font: inherit;
+    line-height: 1.6;
+    cursor: pointer;
+  }
+
+  button[aria-pressed='true'] {
+    background: var(--ink);
+    color: var(--bg);
+  }
+}
+
+.themeToggle,
+.menuButton {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  border: 1px solid var(--line);
+  border-radius: 999px;
+  background: transparent;
+  color: var(--ink);
+  cursor: pointer;
+}
+
+.cv {
+  @include button-dark;
+  padding: 0 18px;
+  font-size: 15px;
+}
+
+// Desktop: the menu wrapper disappears and its children sit in the bar like the reference
+@media (min-width: $menu-breakpoint) {
+  .menuButton {
+    display: none;
+  }
+
+  .menu {
+    display: contents;
+  }
+}
+
+// Mobile: section links, language, theme and CV move into a dropdown panel
+@media (max-width: #{$menu-breakpoint - 0.02px}) {
+  .menu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    padding: 8px var(--gutter) 24px;
+    border-bottom: 1px solid var(--line);
+    background: var(--bg);
+    box-shadow: var(--shadow-card);
+  }
+
+  .menuOpen {
+    display: block;
+  }
+
+  .links {
+    flex-direction: column;
+    gap: 0;
+    font-size: 17px;
+
+    a {
+      display: block;
+      padding: 12px 0;
+      border-bottom: 1px solid var(--line);
+    }
+  }
+
+  .controls {
+    flex-wrap: wrap;
+    margin-top: 20px;
+  }
+}

@@ -1,0 +1,80 @@
+@use '../../styles/mixins' as *;
+
+.contact {
+  @include container;
+  padding-top: 72px;
+  padding-bottom: 96px;
+}
+
+.box {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 32px;
+  justify-content: space-between;
+  align-items: flex-end;
+  padding: clamp(32px, 6vw, 72px);
+  border-radius: var(--radius-xl);
+  background: var(--soft);
+}
+
+.text {
+  flex: 999 1 480px;
+  min-width: 0;
+}
+
+.title {
+  margin: 0 0 16px;
+  font-family: var(--font-display);
+  font-weight: 600;
+  font-size: clamp(64px, 10vw, 152px);
+  line-height: 0.92;
+  letter-spacing: -0.05em;
+  color: var(--ink);
+}
+
+.accent {
+  font-family: var(--font-accent);
+  font-style: italic;
+  font-weight: 400;
+  color: var(--accent);
+}
+
+.blurb {
+  margin: 0;
+  color: var(--on-soft);
+}
+
+.actions {
+  flex: 1 1 260px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  min-width: 0;
+
+  a {
+    border-radius: 12px;
+    text-align: center;
+  }
+}
+
+.email {
+  @include button-dark;
+  padding: 16px 22px;
+}
+
+.outline {
+  @include button-outline;
+  padding: 15px 22px;
+}
+
+.small {
+  display: flex;
+  gap: 10px;
+
+  .outline {
+    flex: 1;
+    min-width: 0;
+    padding: 13px;
+    font-size: 15px;
+  }
+}

@@ -20,12 +20,10 @@ import '@fontsource/instrument-serif/latin-400-italic.css'
 import '@fontsource/instrument-serif/latin-ext-400-italic.css'
 import './index.scss'
 import App from './App.tsx'
-import ThemeInitializer from './ThemeInitializer'
 import LanguageProvider from './i18n/LanguageProvider'
 
 createRoot(document.getElementById('root')!).render(
   <StrictMode>
-    <ThemeInitializer />
     <LanguageProvider>
       <App />
     </LanguageProvider>

@@ -63,6 +63,11 @@ button {
   top: 16px;
 }
 
+// The skip link moves focus here; the whole <main> doesn't need a ring
+main:focus {
+  outline: none;
+}
+
 .visually-hidden {
   position: absolute;
   width: 1px;

@@ -15,7 +15,8 @@
     "downloadCv": "Descargar CV",
     "themeToLight": "Cambiar a modo claro",
     "themeToDark": "Cambiar a modo oscuro",
-    "languageLabel": "Idioma"
+    "languageLabel": "Idioma",
+    "menu": "Menú"
   },
   "hero": {
     "location": "Buenos Aires (GMT-3)",
