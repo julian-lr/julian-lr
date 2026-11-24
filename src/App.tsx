@@ -8,6 +8,7 @@ import Skills from './components/Skills/Skills'
 import WorkWithMe from './components/WorkWithMe/WorkWithMe'
 import Contact from './components/Contact/Contact'
 import Footer from './components/Footer/Footer'
+import IntroLoader from './components/IntroLoader/IntroLoader'
 import useLanguage from './hooks/useLanguage'
 
 export default function App() {
@@ -30,6 +31,7 @@ export default function App() {
         <Contact />
       </main>
       <Footer />
+      <IntroLoader />
     </>
   )
 }
