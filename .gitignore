@@ -16,6 +16,11 @@ dist-ssr
 .wrangler
 .dev.vars*
 
+# Redesign handoff package (local reference only)
+README-FIRST.md
+docs/
+.github/copilot-instructions.md
+
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json
