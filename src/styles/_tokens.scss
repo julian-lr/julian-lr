@@ -1,0 +1,63 @@
+// julianlr.com — design tokens
+// Light is the default. Dark applies when <html data-theme="dark"> (same attribute the
+// current site's useTheme hook and index.html bootstrap script already set).
+
+:root {
+  // Color
+  --bg: #F3F0E8;            // page background ("paper")
+  --surface: #FBFAF6;       // cards, highlight strip, profile card
+  --ink: #15171C;           // headings, primary text, dark buttons
+  --body: #3A3F48;          // paragraph text
+  --muted: #555B66;         // labels, secondary text (passes 4.5:1 on --bg)
+  --line: #DCD6C8;          // borders and dividers
+  --soft: #E3EDE7;          // pale green panels (contact box, result pills)
+  --on-soft: #1E3D30;       // text on --soft
+  --soft-line: #B9D3C4;     // borders inside --soft areas
+  --accent: #1E6B4E;        // "pass green": links, primary button, section labels
+  --on-accent: #FFFFFF;     // text on --accent
+  --on-ink-accent: #8FD3B0; // mint, only on --ink backgrounds (logo tile check, status text)
+  --on-ink-muted: #C9CCD2;  // secondary text on --ink backgrounds
+  --placeholder: #E6E0D2;   // image placeholders while loading
+
+  // Type
+  --font-display: 'Space Grotesk', system-ui, sans-serif; // headings, logo
+  --font-body: 'Inter', system-ui, sans-serif;            // body copy
+  --font-mono: 'JetBrains Mono', ui-monospace, monospace; // small labels, dates
+  --font-accent: 'Instrument Serif', Georgia, serif;      // italic accent word, used once ("talk.")
+
+  // Layout
+  --container: 1200px;
+  --gutter: 24px;
+  --radius-sm: 10px;
+  --radius-md: 16px;
+  --radius-lg: 20px;
+  --radius-xl: 28px;
+  --shadow-card: 0 1px 0 var(--line), 0 24px 48px -28px rgba(21, 23, 28, 0.35);
+}
+
+[data-theme='dark'] {
+  --bg: #121418;
+  --surface: #1A1D22;
+  --ink: #ECE8DF;
+  --body: #C9CCD2;
+  --muted: #A3A8B1;
+  --line: #2E323A;
+  --soft: #1B2B24;
+  --on-soft: #B9DCC8;
+  --soft-line: #2F4A3D;
+  --accent: #5FBF93;
+  --on-accent: #121418;
+  --on-ink-accent: #1E6B4E;
+  --on-ink-muted: #3A3F48;
+  --placeholder: #22262C;
+}
+
+// Type scale used in the design (fluid between phone and desktop)
+// h1 (name):            clamp(44px, 6vw, 76px), weight 600, line-height 1.02, letter-spacing -0.035em
+// hero subtitle (role):  clamp(22px, 2.4vw, 28px), weight 500, color --muted
+// h2 (section titles):   clamp(32px, 4vw, 48px), weight 600, line-height 1.08, letter-spacing -0.03em
+// "Let's talk." title:   clamp(64px, 10vw, 152px), weight 600, line-height 0.92, letter-spacing -0.05em
+// h3 (entries):          22px, weight 600
+// body:                  17px / 1.6 (Inter); lead paragraph 19px
+// section label:         13px mono, color --accent, e.g. "02 — experience"
+// small/meta:            12–14px; dates in 13px mono --muted
