@@ -1,0 +1,171 @@
+{
+  "meta": {
+    "lang": "es",
+    "title": "Julián Laurito Riscica · Web & Marketing Automation Engineer",
+    "description": "Web & Marketing Automation Engineer en Buenos Aires, con más de 7 años en Salesforce Marketing Cloud, desarrollo de emails, QA y Adobe Experience Manager. Disponible para trabajos por contrato.",
+    "ogImageAlt": "Logo de julianlr con el texto Julián Laurito Riscica, Web & Marketing Automation Engineer"
+  },
+  "nav": {
+    "skip": "Ir al contenido",
+    "about": "Sobre mí",
+    "experience": "Experiencia",
+    "skills": "Habilidades",
+    "workWithMe": "Trabajemos juntos",
+    "contact": "Contacto",
+    "downloadCv": "Descargar CV",
+    "themeToLight": "Cambiar a modo claro",
+    "themeToDark": "Cambiar a modo oscuro",
+    "languageLabel": "Idioma"
+  },
+  "hero": {
+    "location": "Buenos Aires (GMT-3)",
+    "name": "Julián Laurito Riscica",
+    "role": "Web & Marketing Automation Engineer",
+    "lead": "Más de 7 años en Salesforce Marketing Cloud, desarrollo de emails, QA y Adobe Experience Manager. Hoy trabajo en Kopius y estoy disponible para trabajos por contrato.",
+    "ctaPrimary": "Ver mi experiencia",
+    "ctaSecondary": "Trabajemos juntos",
+    "profile": {
+      "title": "perfil",
+      "rows": [
+        { "label": "rol", "value": "Web & Marketing Automation Engineer" },
+        { "label": "hoy", "value": "Kopius · SFMC y AEM para un cliente enterprise" },
+        { "label": "experiencia", "value": "Más de 7 años · de QA a líder de equipo de emails" },
+        { "label": "idiomas", "value": "Español (nativo) · Inglés (profesional completo) · Portugués (básico)" },
+        { "label": "base", "value": "Buenos Aires · ciudadano argentino e italiano" }
+      ],
+      "statusLabel": "estado",
+      "statusValue": "disponible para contratos"
+    }
+  },
+  "highlights": [
+    { "value": "+7 años", "label": "en SFMC, email marketing y QA" },
+    { "value": "31% más rápido", "label": "en promedio para producir emails, con una nueva librería de componentes" },
+    { "value": "20% menos", "label": "de tiempo de QA en promedio, con una data extension de prueba documentada" },
+    { "value": "Ex líder de equipo", "label": "de 4 desarrolladores de email en Accenture (2024–2026)" }
+  ],
+  "about": {
+    "label": "01 — sobre mí",
+    "title": "Hola, soy Julián.",
+    "photoAlt": "Julián Laurito Riscica",
+    "paragraphs": [
+      "Empecé en QA, revisando sitios web, emails y banners. Esa atención al detalle me llevó a Salesforce Marketing Cloud, donde pasé de trainee a liderar un equipo de desarrollo de emails para un banco global. En el camino trabajé para marcas de banca y mercados financieros, telecomunicaciones, retail, automotrices, farmacéuticas, turismo y parques temáticos.",
+      "Hoy trabajo con SFMC y Adobe Experience Manager: campañas, segmentación, journeys, desarrollo de emails y el QA que hace que todo funcione. Me importa que los emails sean accesibles, respetar el consentimiento de las personas y explicar las cosas en un lenguaje claro.",
+      "También estudio Administración de Empresas en la UTN, lo que me ayuda a entender por qué existe una campaña, no solo cómo se arma. Cuando no estoy trabajando, seguramente esté pescando, jugando a los videojuegos o con mi familia."
+    ]
+  },
+  "experience": {
+    "label": "02 — experiencia",
+    "title": "Dónde trabajé.",
+    "linkedin": "Perfil completo en LinkedIn →",
+    "items": [
+      {
+        "dates": "may. 2026 — hoy",
+        "title": "Web & Marketing Automation Engineer · Kopius",
+        "text": "Doy soporte a un cliente enterprise estratégico con SFMC y AEM: operaciones de contenido web, ejecución de emails, personalización, QA, entrega de campañas y resolución de problemas."
+      },
+      {
+        "dates": "oct. 2025 — may. 2026",
+        "title": "CRM & Marketing Automation Specialist freelance · United Parks & Resorts",
+        "text": "SFMC para varias marcas de parques: ejecución de campañas, segmentación con SQL, data extensions, journeys, QA y documentación. También planificación de SMS, estrategia de opt-in y de datos."
+      },
+      {
+        "dates": "ene. 2022 — abr. 2026",
+        "title": "Accenture",
+        "roles": [
+          { "role": "User Experience Arch Analyst", "years": "2022–2026", "text": "Desde mediados de 2024 lideré el equipo de desarrollo de emails en SFMC para un banco global: cuatro desarrolladores, emails dinámicos, datos de prueba, QA de campañas y mentoría. Antes, QA de contenido y desarrollo de emails para un proyecto de retail." },
+          { "role": "Digital Content Creation Associate", "years": "2022", "text": "Empecé como QA y trainee de SFMC en una cuenta de telecomunicaciones, y después pasé a desarrollo de emails, data extensions, triggers, automatizaciones y reportes mensuales para Power BI." }
+        ]
+      },
+      {
+        "dates": "may. — dic. 2021",
+        "title": "QC Analyst · Globant",
+        "text": "QA manual y automatizado para una plataforma de e-commerce de turismo y su contenido en AEM: pruebas de regresión, integración, A/B, cross-browser y responsive."
+      },
+      {
+        "dates": "nov. 2019 — may. 2021",
+        "title": "QA Analyst · Wunderman Thompson",
+        "text": "QA de sitios web, campañas de email, banners y piezas digitales para banca, telecomunicaciones, farmacéuticas, retail, tecnología y automotrices. Empecé en <em>Por Tus Ojos</em> para el INCUCAI, una campaña de donación de córneas que ganó un León de Plata en Cannes y el Grand Prix de Epica."
+      },
+      {
+        "dates": "2018 — 2019",
+        "title": "Primeros trabajos",
+        "text": "Content Analyst en MRM//McCann (AEM, sitio de e-commerce automotriz), calidad de catálogo para MercadoLibre en Voolkia, y mis comienzos en ventas en un contact center."
+      }
+    ]
+  },
+  "work": {
+    "label": "03 — proyecto destacado",
+    "title": "Un proyecto para ver en detalle.",
+    "project": {
+      "meta": "Accenture · Líder de equipo · Banca · 2024–2026",
+      "title": "Emails más rápidos y seguros para un banco global",
+      "text": "Lideré un equipo de cuatro desarrolladores de email en Marketing Cloud. Implementamos una librería de componentes nueva, basada en la nueva guía de marca del banco y en buenas prácticas de desarrollo de emails, y una data extension de prueba que cubre todas las combinaciones posibles de campos, con documentación clara para agilizar el QA.",
+      "pills": ["<strong>31%</strong> menos tiempo de producción, en promedio", "<strong>20%</strong> menos tiempo de QA, en promedio", "La librería se adoptó después para el rebranding global del banco"]
+    }
+  },
+  "skills": {
+    "label": "04 — habilidades y formación",
+    "title": "Con qué trabajo.",
+    "groups": [
+      { "title": "Salesforce Marketing Cloud", "text": "Email Studio, Journey Builder, Automation Studio, data extensions, AMPscript, CloudPages, MobileConnect" },
+      { "title": "Datos y segmentación", "text": "SQL, SOQL, segmentación de audiencias, personalización, estrategia de opt-in y de datos" },
+      { "title": "Email y QA", "text": "Emails en HTML/CSS, librerías de componentes, datos de prueba, pruebas cross-client, de regresión y A/B" },
+      { "title": "Web", "text": "Operaciones de contenido en Adobe Experience Manager y DA.live, HTML, CSS, y cada vez más JavaScript y React" }
+    ],
+    "education": {
+      "title": "Formación",
+      "items": [
+        { "title": "Licenciatura en Administración de Empresas", "detail": "Universidad Tecnológica Nacional (UTN) · 2025–2028, en curso" },
+        { "title": "Front-end Developer", "detail": "Coderhouse · 2023–2024" }
+      ]
+    },
+    "certifications": {
+      "title": "Certificaciones y cursos",
+      "items": ["AEM Content Author", "Software Quality Assurance", "Exploring CI: Continuous Integration & CI Tools", "Diseño web · JavaScript · Desarrollo web"]
+    },
+    "languages": {
+      "title": "Idiomas",
+      "items": [
+        { "name": "Español", "level": "nativo" },
+        { "name": "Inglés", "level": "profesional completo" },
+        { "name": "Portugués", "level": "básico" }
+      ]
+    }
+  },
+  "workWithMe": {
+    "label": "05 — trabajemos juntos",
+    "title": "Disponible para trabajos por contrato.",
+    "intro": "Si tu equipo usa Marketing Cloud y necesita una mano extra, te puedo ayudar de dos maneras.",
+    "options": [
+      { "tag": "corto plazo", "title": "Evaluación", "text": "Reviso tus data extensions, journeys, templates y proceso de QA, y te entrego por escrito una lista de mejoras priorizadas." },
+      { "tag": "largo plazo", "title": "Soporte continuo", "text": "Me sumo a tu equipo como contractor: campañas, segmentación, desarrollo de emails, QA y documentación, semana a semana." }
+    ],
+    "bookCall": "Agendá una llamada introductoria gratis →"
+  },
+  "contact": {
+    "titleBefore": "",
+    "titleAccent": "Hablemos.",
+    "text": "Por un proyecto, un puesto, una consulta rápida o simplemente para conectar. Respondo dentro de un día hábil.",
+    "email": "hello@julianlr.com",
+    "bookCall": "Agendá una llamada gratis",
+    "linkedin": "LinkedIn",
+    "github": "GitHub",
+    "cv": "CV"
+  },
+  "footer": {
+    "copyright": "© 2026 Julián Laurito Riscica",
+    "built": "Hecho con React + TypeScript en Cloudflare Workers · probado antes de publicar, obvio"
+  },
+  "loader": {
+    "checks": ["✓ links", "✓ renderizado", "✓ consentimiento"],
+    "tagline": "listo para despegar",
+    "skip": "saltar →"
+  },
+  "links": {
+    "email": "mailto:hello@julianlr.com",
+    "bookCall": "https://calendar.app.google/YKStnZk9QJqmj7269",
+    "linkedin": "https://www.linkedin.com/in/julian-lr",
+    "github": "https://github.com/julian-lr",
+    "cv": "/cv.pdf"
+  }
+}
