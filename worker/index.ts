@@ -83,7 +83,7 @@ Sent from julianlr.com contact form
       },
       body: JSON.stringify({
         from: 'noreply@julianlr.com',
-        to: ['hi@julianlr.com'],
+        to: ['hello@julianlr.com'],
         reply_to: email,
         subject: `Contact Form: ${subject}`,
         html: emailHtml,

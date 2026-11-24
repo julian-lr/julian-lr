@@ -2,7 +2,7 @@
 
 **Julián Laurito Riscica** — Senior Web & Marketing Automation Engineer based in Buenos Aires, Argentina 🇦🇷
 
-I currently support web operations and marketing automation for a major global financial markets organization, working across Salesforce Marketing Cloud, Adobe Experience Manager, and DA.live. Before that, I led a four-person email development team at Accenture Song for a major international bank, and spent close to 8 years across email marketing, QA, campaign execution, and martech more broadly.
+I currently support web operations and marketing automation for a major global financial markets organization, working across Salesforce Marketing Cloud, Adobe Experience Manager, and DA.live. Before that, I led a four-person email development team at Accenture for a major international bank, and spent 7+ years across email marketing, QA, campaign execution, and martech more broadly.
 
 My work sits at the intersection of hands-on technical execution and marketing operations — planning, segmentation, QA, and governance, not just code. I'm also expanding further into modern frontend engineering (React, TypeScript, Vite) and edge/serverless platforms like Cloudflare Workers, and pursuing a Business Administration degree to sharpen the strategic side of how I approach martech.
 
@@ -57,7 +57,7 @@ My work sits at the intersection of hands-on technical execution and marketing o
 ## 📬 Reach Out
 
 - 🌐 [julianlr.com](https://julianlr.com)
-- ✉️ hi@julianlr.com
+- ✉️ hello@julianlr.com
 - 💼 [LinkedIn](https://linkedin.com/in/julian-lr)
 
 Thanks for stopping by — and if you read this far, we should probably talk. 👋
