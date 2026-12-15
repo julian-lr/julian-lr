@@ -8,7 +8,7 @@ export default function About() {
   return (
     <section id="about" className={styles.about} aria-labelledby="about-title">
       <div className={styles.photo}>
-        <img src="/profile.jpg" alt={about.photoAlt} width={644} height={644} loading="lazy" decoding="async" />
+        <img src="/profile.jpg" alt={about.photoAlt} width={800} height={800} loading="lazy" decoding="async" />
       </div>
       <div className={styles.text}>
         <p className={styles.label}>{about.label}</p>
